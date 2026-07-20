@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "PoolProof",
+    "slug": "marlin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "poolproof",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "co.steptechnologies.poolproof",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0E5B6A",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "co.steptechnologies.poolproof"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0E5B6A",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "owner": "step-technologies",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2bfe39ed-f2b4-42bc-8881-d6a8ed4ff962"
+      }
+    }
+  }
+}
